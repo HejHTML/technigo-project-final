@@ -63,9 +63,9 @@ export const Quiz = () => {
             <>
                 <div className={`ticker ${tickerRunning ? "" : "fade"}`}>
                     <div className="ticker-track">
-                        <span> DUGER MITT LÖSENORD? </span>
-                        <span>⚡ TESTA DINA KUNSKAPER ⚡</span>
-                        <span> BLI MER CYBERSÄKER MED CYBERWISE! </span>
+                        <span> Always look on the bright side of life </span>
+                        <span>⚡ We are the knights who say… Ni! ⚡</span>
+                        <span> Det luktar Python!</span>
                     </div>
                 </div>
 
