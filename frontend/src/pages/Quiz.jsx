@@ -75,7 +75,7 @@ export const Quiz = () => {
                         <h1>🛡️ Välkommen till CyberWise</h1>
 
                         <p>
-                            Testa dina kunskaper om cybersäkerhet!
+                            Testa dina kunskaper om Python!
                         </p>
 
                         <button
