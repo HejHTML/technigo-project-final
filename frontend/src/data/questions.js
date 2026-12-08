@@ -1,5 +1,16 @@
 export const questions = [
   {
+    question: "Vad är programspråket Python uppkallat efter?",
+    options: [
+      "Ormen pyton",
+      "Den brittiska komediserien Monty Python's Flying Circus",
+      "En grekisk gudinna",
+      "Ett företag som hette Python Systems",
+    ],
+    answer: "Den brittiska komediserien Monty Python's Flying Circus",
+  },
+
+  {
     question: "Vad gör raden antal = 5?",
     options: [
       "Jämför om antal är 5",
