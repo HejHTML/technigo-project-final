@@ -28,16 +28,6 @@ export const questions = [
     answer: "2.5",
   },
 
-  {
-    question: "Vad händer vid 86000 / 0?",
-    options: [
-      "Resultatet blir 0",
-      "Resultatet blir None",
-      "Resultatet blir oändligt",
-      "Programmet kraschar med ZeroDivisionError",
-    ],
-    answer: "Programmet kraschar med ZeroDivisionError",
-  },
 
   {
     question: "Vilket av dessa är en jämförelse och inte en tilldelning?",
