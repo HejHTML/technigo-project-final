@@ -1,68 +1,68 @@
 import { useQuiz } from "../context/QuizContext"
-import { useState, useEffect } from "react"
-import axios from "axios"
+// import { useState, useEffect } from "react"
+// import axios from "axios"
 import { useNavigate } from "react-router-dom"
 
-const API_URL = "https://technigo-project-final-8cry.onrender.com"
+// const API_URL = "https://technigo-project-final-8cry.onrender.com"
 
 export const Result = () => {
     const {
         score,
-        name,
-        setName,
-        saved,
-        setSaved,
+        // name,
+        // setName,
+        // saved,
+        // setSaved,
         setScore
     } = useQuiz()
 
     const navigate = useNavigate()
 
-    const [leaderboard, setLeaderboard] = useState([])
-    const [errorMessage, setErrorMessage] = useState("")
+    // const [leaderboard, setLeaderboard] = useState([])
+    // const [errorMessage, setErrorMessage] = useState("")
 
     // 🏆 fetch leaderboard
-    const fetchLeaderboard = async () => {
-        try {
-            const res = await axios.get(`${API_URL}/scores`)
-            setLeaderboard(res.data)
-        } catch (error) {
-            setErrorMessage("Kunde inte ladda leaderboard")
-        }
-    }
+    // const fetchLeaderboard = async () => {
+    //     try {
+    //         const res = await axios.get(`${API_URL}/scores`)
+    //         setLeaderboard(res.data)
+    //     } catch (error) {
+    //         setErrorMessage("Kunde inte ladda leaderboard")
+    //     }
+    // }
 
-    useEffect(() => {
-        fetchLeaderboard()
-    }, [])
+    // useEffect(() => {
+    //     fetchLeaderboard()
+    // }, [])
 
     // 💾 save score
-    const saveScoreToBackend = async () => {
-        const trimmedName = name.trim()
+    // const saveScoreToBackend = async () => {
+    //     const trimmedName = name.trim()
 
-        if (trimmedName.length < 4) {
-            setErrorMessage("Namn måste vara minst 4 tecken")
-            return
-        }
+    //     if (trimmedName.length < 4) {
+    //         setErrorMessage("Namn måste vara minst 4 tecken")
+    //         return
+    //     }
 
-        try {
-            await axios.post(`${API_URL}/scores`, {
-                name: trimmedName,
-                score
-            })
+    //     try {
+    //         await axios.post(`${API_URL}/scores`, {
+    //             name: trimmedName,
+    //             score
+    //         })
 
-            setSaved(true)
-            setErrorMessage("")
-            fetchLeaderboard()
-        } catch (error) {
-            setErrorMessage("Kunde inte spara resultatet")
-        }
-    }
+    //         setSaved(true)
+    //         setErrorMessage("")
+    //         fetchLeaderboard()
+    //     } catch (error) {
+    //         setErrorMessage("Kunde inte spara resultatet")
+    //     }
+    // }
 
     // 🔄 play again
     const handlePlayAgain = () => {
         setScore(0)
-        setName("")
-        setSaved(false)
-        setErrorMessage("")
+        // setName("")
+        // setSaved(false)
+        // setErrorMessage("")
         navigate("/")
     }
 
@@ -74,7 +74,7 @@ export const Result = () => {
                 <h2>Ditt resultat: {score}</h2>
 
                 {/* INPUT + SAVE */}
-                {!saved && (
+                {/* {!saved && (
                     <>
                         <input
                             placeholder="Fyll i ditt namn (valfritt)"
@@ -96,12 +96,12 @@ export const Result = () => {
                             <p className="error-message">{errorMessage}</p>
                         )}
                     </>
-                )}
+                )} */}
 
                 {/* SAVED MESSAGE */}
-                {saved && (
+                {/* {saved && (
                     <p>Ditt resultat är sparat ✅</p>
-                )}
+                )} */}
 
                 {/* 🔄 ALWAYS AVAILABLE BUTTON */}
                 <div style={{ marginTop: "20px" }}>
@@ -114,7 +114,7 @@ export const Result = () => {
                 </div>
 
                 {/* 🏆 Leaderboard */}
-                <div className="leaderboard">
+                {/* <div className="leaderboard">
                     <h2>🏆 Resultat</h2>
 
                     {leaderboard.map((item, index) => (
@@ -124,7 +124,7 @@ export const Result = () => {
                             <span className="player-score">{item.score} poäng</span>
                         </div>
                     ))}
-                </div>
+                </div> */}
 
             </div>
         </div>
